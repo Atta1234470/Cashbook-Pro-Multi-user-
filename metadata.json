@@ -1,0 +1,6 @@
+{
+  "name": "Simply CashBook",
+  "description": "Professional, offline-first digital ledger to track cash-in, cash-out, attach receipts, voice record transactions, and generate modern financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
